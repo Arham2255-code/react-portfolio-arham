@@ -1,0 +1,34 @@
+/* src/index.css */
+
+/* 1. Body Background (Dark Theme fix) */
+/* Yeh guarantee karta hai ki poora page Bootstrap ke dark color (#212529) ka rahe */
+body {
+  /* !important isliye lagaya gaya hai takay yeh Bootstrap ki default setting ko override kar sake */
+  background-color: #212529 !important; 
+}
+
+/* 2. Scroll Behavior (Smooth scrolling ke liye) */
+/* Yeh poori website par smooth scrolling apply karta hai jab aap links par click karte hain */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 3. Custom Sidebar Styling (Zaroori) */
+/* Sidebar ko thoda transition dete hain */
+.sidebar {
+  transition: all 0.3s ease;
+}
+
+/* 4. Content Area Margin (Zaroori) */
+/* Yeh zaroori hai takay main content sidebar ke neeche ya peeche na chala jaaye */
+.content-area {
+  margin-left: 0; /* Mobile devices (d-none) ke liye default */
+}
+
+/* Desktop devices (jab sidebar dikhega) ke liye margin left set karte hain */
+/* Humne App.js mein sidebar ki width 100px rakhi thi */
+@media (min-width: 768px) { 
+  .content-area {
+    margin-left: 100px; 
+  }
+}
